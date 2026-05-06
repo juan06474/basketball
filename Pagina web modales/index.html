@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="stylesheet" href="index.css">
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Basketball</title>
+
+</head>
+<body>
+
+<nav>
+    <h1>Basketball</h1>
+    <ul>
+    <li><a href="#inicio">Inicio</a></li>
+    <li><a href="#carrusel">Carrusel</a></li>
+    <li><a href="#fotos">Fotos</a></li>
+    </ul>
+</nav>
+
+
+<section id="inicio">
+    <h2>Bienvenido al mundo del <span>Basketball</span></h2>
+</section>
+
+
+<section id="carrusel">
+    <p class="titulo">Carrusel de Fotos</p>
+    <div class="carrusel-contenedor">
+    <button class="flecha izq" onclick="mover(-1)">&#8249;</button>
+    <div class="carrusel">
+    <div class="carrusel-pista" id="pista">
+    <img src="img/dunk doble.avif" alt="persona"onclick="abrir(this)"/>
+    <img src="img/persona.jpeg" alt="Slam Dunk" onclick="abrir(this)"/>
+    <img src="img/balon.png" alt="El Balón"  onclick="abrir(this)"/>
+    <img src="img/aro1.1.jpg" alt="El Aro"    onclick="abrir(this)"/>
+    <img src="img/cancha1.3.jpg" alt="El Equipo" onclick="abrir(this)"/>
+    </div>
+    </div>
+    <button class="flecha der" onclick="mover(1)">&#8250;</button>
+    </div>
+
+    <div class="puntos" id="puntos"></div>
+</section>
+
+
+<section id="fotos">
+    <p class="titulo">Galería de Fotos</p>
+    <div class="galeria">
+    <img src="img/cancha.jpg" alt="Cancha"   onclick="abrir(this)"/>
+    <img src="img/dunk.jpg" alt="Dunk"    onclick="abrir(this)"/>
+    <img src="img/balon.png" alt="Balón"   onclick="abrir(this)"/>
+    <img src="img/aro.jpg" alt="Aro"     onclick="abrir(this)"/>
+    <img src="img/equipo.webp" alt="Equipo"  onclick="abrir(this)"/>
+    <img src="img/cancha de noche.webp" alt="Noche"   onclick="abrir(this)"/>
+    </div>
+</section>
+
+<div id="modal">
+    <img id="modal-img" src="" alt=""/>
+    <script src="java.js"></script>
+</div>
+</body>
+</html>

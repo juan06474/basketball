@@ -1,0 +1,133 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: #fff;
+    }
+
+    nav {
+    background: #222;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    border-bottom: 3px solid #F55C1B;
+    }
+    nav h1 { color: #F55C1B; font-size: 1.5rem; }
+    nav ul { list-style: none; display: flex; gap: 1.5rem; }
+    nav ul a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: bold;
+    }
+    nav ul a:hover { color: #F55C1B; }
+
+    #inicio {
+    text-align: center;
+    padding: 4rem 2rem;
+    background: #1a1a1a;
+    }
+    #inicio h2 { font-size: 2.5rem; margin-bottom: 1rem; }
+    #inicio h2 span { color: #F55C1B; }
+    #inicio p { color: #aaa; font-size: 1rem; }
+
+
+    .titulo {
+    text-align: center;
+    padding: 3rem 1rem 1.5rem;
+    font-size: 1.5rem;
+    color: #F55C1B;
+    }
+
+    .carrusel-contenedor {
+    position: relative;
+    max-width: 700px;
+    margin: 0 auto 1rem;
+    }
+    .carrusel {
+    overflow: hidden;
+    border-radius: 8px;
+    }
+    .carrusel-pista {
+    display: flex;
+    transition: transform 0.4s ease;
+    }
+    .carrusel-pista img {
+    min-width: 100%;
+    height: 380px;
+    object-fit: cover;
+    cursor: pointer;
+    display: block;
+    }
+    .flecha {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #F55C1B;
+    border: none;
+    color: #fff;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    font-size: 1.4rem;
+    cursor: pointer;
+    }
+    .flecha.izq { left: -20px; }
+    .flecha.der { right: -20px; }
+
+
+    #fotos { padding-bottom: 3rem; }
+    .galeria {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 0 1rem;
+    }
+    .galeria img {
+    width: 100%;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+    border-radius: 6px;
+    cursor: pointer;
+    display: block;
+    transition: opacity 0.2s;
+    }
+    .galeria img:hover { opacity: 0.75; }
+    #modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.88);
+    z-index: 999;
+    align-items: center;
+    justify-content: center;
+    }
+    #modal.abierto { display: flex; }
+    #modal img {
+    max-width: 90vw;
+    max-height: 80vh;
+    border-radius: 8px;
+    object-fit: contain;
+    }
+    #cerrar {
+    position: absolute;
+    top: 1rem; right: 1.5rem;
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 2.5rem;
+    cursor: pointer;
+    }
+
+
+    footer {
+    text-align: center;
+    padding: 1.5rem;
+    background: #222;
+    color: #666;
+    font-size: 0.85rem;
+    }
